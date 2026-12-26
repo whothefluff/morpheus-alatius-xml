@@ -3174,9 +3174,6 @@ ad-mo^dum
 :wd:ad-mo^dum	adverb
 
 	<pos>adj.</pos>	
-:le:admodum
-:no:ad-mo^d	us_i neut
-
 	<pos>adv.</pos>	<pos>adj.</pos>
 admo^ni^ti^o		
 :le:admonitio
@@ -109171,9 +109168,6 @@ larva_lis		<orth type=alt>laru^a_lis</orth>
 
 
 larvans		<itype>ntis</itype>	<gen>m.</gen>
-laru^a_tus		
-:le:laruatus
-:aj:la_ru^a_t	us_a_um
 
 
 Larymna		
@@ -118467,8 +118461,9 @@ Mandu_ri^a
 
 ma_ne		<itype>indecl.</itype>	<gen>n.</gen>
 :le:mane
-:wd:ma_ne	irreg_nom3 fem sg
-:wd:ma_ni	irreg_nom3 fem abl sg early
+:wd:ma_ne	irreg_nom3 neut nom voc acc sg
+:wd:ma_ne	irreg_nom3 neut abl sg
+:wd:ma_ni_	irreg_nom3 neut abl sg early
 
 
 manenti^a		
