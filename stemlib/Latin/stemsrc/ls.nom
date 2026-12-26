@@ -118838,6 +118838,7 @@ ma_ne		<itype>indecl.</itype>	<gen>n.</gen>
 :wd:ma_ne	irreg_nom3 neut nom voc acc sg
 :wd:ma_ne	irreg_nom3 neut abl sg
 :wd:ma_ni_	irreg_nom3 neut abl sg early
+:wd:ma_ne	adverb
 
 
 manenti^a		
@@ -188388,11 +188389,6 @@ singu^la_ris
 singu^la_ris		
 :le:singularis
 :no:singu^la_r	is_is masc
-
-
-singu^la_ris	<itype>Hence</itype>	
-:le:singularis
-:wd:singu^la_ris	adverb
 
 
 singu^la_ri^ter		<orth>singla_-ri^ter</orth>
