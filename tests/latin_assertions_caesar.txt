@@ -2,3 +2,6 @@
 
 # L&S has the adverb citro inside citer, and its entry citro only sends there (Caes. Gall. 1.42.5, citroque).
 citro	citer citrum
+
+# L&S's undeviginti, with no other spelling (Caes. Gall. 1.8.1 and 2.4.9, XVIIII).
+undeviginti	undeviginti
