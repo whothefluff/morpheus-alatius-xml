@@ -9,11 +9,12 @@ facile	facilis	fa^ci^l+e	adjective 3rd vocative neuter singular is_e
 facile	facilis	fa^ci^le	adverb adverb indeclform
 # An adverb alone, without the cases of a noun in -um
 admodum	admodum	admo^dum	adverb adverb indeclform
-# The noun is neuter, with all its cases, beside maneo's and manon's forms
+# The noun is neuter, with all its cases, and the adverb is in its entry, beside maneo's and manon's forms
 mane	mane	ma_ne	noun 3rd ablative neuter singular irreg_nom3 indeclform
 mane	mane	ma_ne	noun 3rd accusative neuter singular irreg_nom3 indeclform
 mane	mane	ma_ne	noun 3rd nominative neuter singular irreg_nom3 indeclform
 mane	mane	ma_ne	noun 3rd vocative neuter singular irreg_nom3 indeclform
+mane	mane	ma_ne	adverb adverb indeclform
 mane	maneo	ma^n+e_	verb imperative singular 2nd present active conj2
 mane	manon	ma_n+e	noun 2nd vocative feminine singular os_i
 mane	manon	ma_n+e	noun 2nd vocative neuter singular os_i
@@ -36,3 +37,21 @@ majore	magnus#1	maj+o_re	adjective 3rd ablative neuter comparative singular or_u
 # larvo's supine, by its spelling with u
 laruatu	larvo	la_ru^a_t+u_	noun dative neuter supine singular pp4
 laruatu	larvo	la_rva_t+u_	noun dative neuter supine singular pp4
+# No adverb: singularis's is singulariter
+singularis	singularis	singu^la_r+i_s	adjective 3rd accusative feminine plural is_e
+singularis	singularis	singu^la_r+i_s	adjective 3rd accusative masculine plural is_e
+singularis	singularis	singu^la_r+i_s	noun 3rd accusative masculine plural is_is
+singularis	singularis	singu^la_r+is	adjective 3rd genitive feminine singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd genitive masculine singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd genitive neuter singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd nominative feminine singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd nominative masculine singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd vocative feminine singular is_e
+singularis	singularis	singu^la_r+is	adjective 3rd vocative masculine singular is_e
+singularis	singularis	singu^la_r+is	noun 3rd genitive masculine singular is_is
+singularis	singularis	singu^la_r+is	noun 3rd nominative masculine singular is_is
+# The adjective alone, without a whole form that had no case
+quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive masculine singular us_a_um
+quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive neuter singular us_a_um
+quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd nominative masculine plural us_a_um
+quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd vocative masculine plural us_a_um

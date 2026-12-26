@@ -2,15 +2,9 @@
 # tests/check_unchanged_output.py: exempt from its comparison in every run, each fails if its output did not change.
 # A commit that changes some output lists its own words here, in place of the ones before.
 
-# An adverb without a noun's cases, and a neuter noun with its cases and its old ablative.
-admodum
+# An adverb inside a noun's entry in L&S.
 mane
-mani
 
-# Comparatives, with a gender for each oblique case.
-majore
-superiore
-
-# larvo's participle and supine, by their spelling with u: L&S has no entry laruatus.
-laruatu
-laruatus
+# An adjective without a false adverb, and another without a whole form that had no case.
+quingenti
+singularis
