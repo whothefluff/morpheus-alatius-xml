@@ -116,7 +116,7 @@ Algidum	Algidus#2 (a high snow-capped mountain)
 Algidum	Algidum (a town upon Algidus)
 
 Alis	Elis (variant for 'Elis')
-alis	alis#1 (spelling for alius)
+alis	alius#2 (old form for alius)
 alis	ala (a wing)
 alis	alo (to feed)
 alis	alum (garlic)
