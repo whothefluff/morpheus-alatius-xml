@@ -544,54 +544,35 @@ xml_readings() {
         ininfl { t = $0; gsub(/<[^>]*>/, "", t); gsub(/&amp;/, "\\&", t); if (t != "") g = g " " t }' | LC_ALL=C sort
 }
 
-# W2 onwards: each word of the kind answers with its lines in tests/xml_whole_forms.txt and nothing else, so the
-# guess for a final n is gone
-test_whole_forms_file() {
-    local file="$SCRIPT_DIR/xml_whole_forms.txt" n=2 word expected actual out
+# Each word of a file in tests/ answers with its lines there and nothing else, under IDs from the given number on
+test_readings_file() {
+    local prefix="$1" n="$2" file_name="$3" file word expected actual out
+    file="$SCRIPT_DIR/$file_name"
     for word in $(grep -v '^#' "$file" | cut -f1 | awk 'NF && !seen[$0]++'); do
         expected=$(awk -F'\t' -v w="$word" '$1 == w' "$file" | LC_ALL=C sort)
         actual=$(xml_readings "$word")
         if [ "$actual" = "$expected" ]; then
-            pass "W$n: $word answers with its whole forms alone"
+            pass "$prefix$n: $word answers with its lines in $file_name alone"
         else
-            fail "W$n: $word: expected [$(printf '%s' "$expected" | cut -f2- | tr '\n' ';')], got [$(printf '%s' "$actual" | cut -f2- | tr '\n' ';')]"
+            fail "$prefix$n: $word: expected [$(printf '%s' "$expected" | cut -f2- | tr '\n' ';')], got [$(printf '%s' "$actual" | cut -f2- | tr '\n' ';')]"
         fi
         out=$(mktemp)
         printf '%s\n' "$word" | "$MORPHEUS" -L >"$out" 2>/dev/null
-        wf_check "W$n ($word)" "$out"
+        wf_check "$prefix$n ($word)" "$out"
         rm -f "$out"
         n=$((n + 1))
     done
 }
-test_whole_forms_file
+
+# With no other line for a word, the guess for a final n is gone
+test_readings_file W 2 xml_whole_forms.txt
 
 # ---------------------------------------------------------------------------
-# 7. Readings that a fix in the stem files sets (F1)
+# 7. Readings that a fix in the stem files or the ending tables sets (F1 onwards)
 # ---------------------------------------------------------------------------
 hr "Readings set by stem fixes"
 
-# F1: facile is facilis's neuter nominative, accusative and vocative, and its adverb, which ls.nom lacked
-test_f1() {
-    local expected actual out
-    expected=$(LC_ALL=C sort <<'EOF'
-facile	facilis	fa^ci^l+e	adjective 3rd accusative neuter singular is_e
-facile	facilis	fa^ci^l+e	adjective 3rd nominative neuter singular is_e
-facile	facilis	fa^ci^l+e	adjective 3rd vocative neuter singular is_e
-facile	facilis	fa^ci^le	adverb adverb indeclform
-EOF
-)
-    actual=$(xml_readings facile)
-    if [ "$actual" = "$expected" ]; then
-        pass "F1: facile answers with the neuter adjective and the adverb alone"
-    else
-        fail "F1: facile: expected [$(printf '%s' "$expected" | cut -f2- | tr '\n' ';')], got [$(printf '%s' "$actual" | cut -f2- | tr '\n' ';')]"
-    fi
-    out=$(mktemp)
-    printf 'facile\n' | "$MORPHEUS" -L >"$out" 2>/dev/null
-    wf_check "F1 (facile)" "$out"
-    rm -f "$out"
-}
-test_f1
+test_readings_file F 1 xml_stem_fixes.txt
 
 # ---------------------------------------------------------------------------
 # 8. Words given inside an entry (S1 onwards)

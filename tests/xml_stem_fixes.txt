@@ -1,0 +1,38 @@
+# Words whose readings a fix in the stem files or the ending tables sets (F1 onwards in run_xml_tests.sh). One line per
+# reading Morpheus answers with, and it answers with no other: the word, the lemma, the stem with the ending after a +,
+# and the grammar. A word's F number is its place among the words here, so a new word goes at the end.
+#
+# facilis's neuter, and its adverb, which ls.nom lacked
+facile	facilis	fa^ci^l+e	adjective 3rd accusative neuter singular is_e
+facile	facilis	fa^ci^l+e	adjective 3rd nominative neuter singular is_e
+facile	facilis	fa^ci^l+e	adjective 3rd vocative neuter singular is_e
+facile	facilis	fa^ci^le	adverb adverb indeclform
+# An adverb alone, without the cases of a noun in -um
+admodum	admodum	admo^dum	adverb adverb indeclform
+# The noun is neuter, with all its cases, beside maneo's and manon's forms
+mane	mane	ma_ne	noun 3rd ablative neuter singular irreg_nom3 indeclform
+mane	mane	ma_ne	noun 3rd accusative neuter singular irreg_nom3 indeclform
+mane	mane	ma_ne	noun 3rd nominative neuter singular irreg_nom3 indeclform
+mane	mane	ma_ne	noun 3rd vocative neuter singular irreg_nom3 indeclform
+mane	maneo	ma^n+e_	verb imperative singular 2nd present active conj2
+mane	manon	ma_n+e	noun 2nd vocative feminine singular os_i
+mane	manon	ma_n+e	noun 2nd vocative neuter singular os_i
+# mane's old ablative, a neuter too, with a long final i
+mani	mane	ma_ni_	noun 3rd ablative neuter singular irreg_nom3 indeclform early
+mani	manon	ma_n+i_	noun 2nd genitive feminine singular os_i
+mani	manon	ma_n+i_	noun 2nd genitive neuter singular os_i
+mani	manon	ma_n+i_	noun 2nd nominative feminine plural os_i
+mani	manon	ma_n+i_	noun 2nd vocative feminine plural os_i
+# A comparative's oblique cases have the three genders, whatever its stem type
+superiore	superus	su^pe^r+io_re	adjective 1st & 2nd ablative feminine comparative singular us_a_um
+superiore	superus	su^pe^r+io_re	adjective 1st & 2nd ablative masculine comparative singular us_a_um
+superiore	superus	su^pe^r+io_re	adjective 1st & 2nd ablative neuter comparative singular us_a_um
+superiore	superus	super+io_re	adjective 3rd ablative feminine comparative singular ior_ius_comp
+superiore	superus	super+io_re	adjective 3rd ablative masculine comparative singular ior_ius_comp
+superiore	superus	super+io_re	adjective 3rd ablative neuter comparative singular ior_ius_comp
+majore	magnus#1	maj+o_re	adjective 3rd ablative feminine comparative singular or_us_comp
+majore	magnus#1	maj+o_re	adjective 3rd ablative masculine comparative singular or_us_comp
+majore	magnus#1	maj+o_re	adjective 3rd ablative neuter comparative singular or_us_comp
+# larvo's supine, by its spelling with u
+laruatu	larvo	la_ru^a_t+u_	noun dative neuter supine singular pp4
+laruatu	larvo	la_rva_t+u_	noun dative neuter supine singular pp4
