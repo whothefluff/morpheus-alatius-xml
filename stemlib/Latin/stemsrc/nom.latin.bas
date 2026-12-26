@@ -1027,9 +1027,6 @@
 :le:quin
 :wd:qui_n	conj
 
-:le:quingenti
-:wd:qui_ngenti_ numeral
-
 :le:quinquaginta
 :wd:qui_nqua_ginta_ numeral
 
