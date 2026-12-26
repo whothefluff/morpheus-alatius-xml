@@ -55,3 +55,11 @@ quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive masculine singular
 quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive neuter singular us_a_um
 quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd nominative masculine plural us_a_um
 quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd vocative masculine plural us_a_um
+# The adverb is citer's, beside its adjective's forms and citrum's
+citro	citer	ci^t+ro_	adjective 1st & 2nd ablative masculine singular er_ra_rum
+citro	citer	ci^t+ro_	adjective 1st & 2nd ablative neuter singular er_ra_rum
+citro	citer	ci^t+ro_	adjective 1st & 2nd dative masculine singular er_ra_rum
+citro	citer	ci^t+ro_	adjective 1st & 2nd dative neuter singular er_ra_rum
+citro	citer	ci_^tro_	adverb adverb indeclform
+citro	citrum	ci_^tr+o_	noun 2nd ablative neuter singular us_i
+citro	citrum	ci_^tr+o_	noun 2nd dative neuter singular us_i
