@@ -63,3 +63,31 @@ citro	citer	ci^t+ro_	adjective 1st & 2nd dative neuter singular er_ra_rum
 citro	citer	ci_^tro_	adverb adverb indeclform
 citro	citrum	ci_^tr+o_	noun 2nd ablative neuter singular us_i
 citro	citrum	ci_^tr+o_	noun 2nd dative neuter singular us_i
+# alius's old nominative, in the entry with its text in L&S
+alis	ala	a_l+i_s	noun 1st ablative feminine plural a_ae
+alis	ala	a_l+i_s	noun 1st dative feminine plural a_ae
+alis	alius#2	a^li^s	noun 2nd nominative masculine singular irreg_nom2 indeclform early
+alis	alo	a^l+is	verb indicative singular 2nd present active conj3
+alis	alum	al+i_s	noun 2nd ablative feminine plural us_i
+alis	alum	al+i_s	noun 2nd ablative neuter plural us_i
+alis	alum	al+i_s	noun 2nd dative feminine plural us_i
+alis	alum	al+i_s	noun 2nd dative neuter plural us_i
+# evolvo's form by diaeresis, beside its spelling with v
+evoluam	evolvo	e_vo^lu^am	verb indicative singular 1st future active conj3
+evoluam	evolvo	e_vo^lu^am	verb subjunctive singular 1st present active conj3
+evoluam	evolvo	e_volv+am	verb indicative singular 1st future active conj3
+evoluam	evolvo	e_volv+am	verb subjunctive singular 1st present active conj3
+# juvo's syncopated form
+juerint	juvo	ju^erint	verb indicative plural 3rd future perfect active perfstem syncope
+juerint	juvo	ju^erint	verb subjunctive plural 3rd perfect active perfstem syncope
+# No adverb: pinguis's is pinguiter
+pinguis	pingue	pingu+is	noun 3rd genitive neuter singular is_is
+pinguis	pinguis	pingu+i_s	adjective 3rd accusative feminine plural is_e
+pinguis	pinguis	pingu+i_s	adjective 3rd accusative masculine plural is_e
+pinguis	pinguis	pingu+is	adjective 3rd genitive feminine singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd genitive masculine singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd genitive neuter singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd nominative feminine singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd nominative masculine singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd vocative feminine singular is_e
+pinguis	pinguis	pingu+is	adjective 3rd vocative masculine singular is_e
