@@ -1,0 +1,4 @@
+# form	required lemma
+
+# L&S has the adverb citro inside citer, and its entry citro only sends there (Caes. Gall. 1.42.5, citroque).
+citro	citer citrum
