@@ -6158,6 +6158,8 @@
 :vs:e_-volv	conj3
 :vs:e_-volv perfstem
 :vs:e_-vo^lu_t pp4
+:vb:e_-vo^lu^am	conj3 1st sg pres subj act orth
+:vb:e_-vo^lu^am	conj3 1st sg fut ind act orth
 :le:evomo
 :vs:e_-vo^m	conj3
 :vs:e_-vo^mu^ perfstem
@@ -9406,6 +9408,8 @@
 :vs:ju_va_v perfstem
 :vs:ju_t pp4
 :vs:ju_va_t pp4
+:vb:ju^erint	perfstem 3rd pl perf subj act syncope
+:vb:ju^erint	perfstem 3rd pl futperf ind act syncope
 :le:labasco
 :vs:la^ba_sc	conj3
 :le:labefacio

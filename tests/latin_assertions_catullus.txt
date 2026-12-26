@@ -1,0 +1,4 @@
+# form	required lemma
+
+# L&S has iuerint inside juvo, for iuverint (Catull. 66.18).
+juerint	juvo
