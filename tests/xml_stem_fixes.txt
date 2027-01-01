@@ -50,9 +50,7 @@ singularis	singularis	singu^la_r+is	adjective 3rd vocative feminine singular is_
 singularis	singularis	singu^la_r+is	adjective 3rd vocative masculine singular is_e
 singularis	singularis	singu^la_r+is	noun 3rd genitive masculine singular is_is
 singularis	singularis	singu^la_r+is	noun 3rd nominative masculine singular is_is
-# The adjective alone, without a whole form that had no case
-quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive masculine singular us_a_um
-quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd genitive neuter singular us_a_um
+# The adjective alone, without a whole form that had no case, and in the plural alone
 quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd nominative masculine plural us_a_um
 quingenti	quingenti	qui_ngent+i_	adjective 1st & 2nd vocative masculine plural us_a_um
 # The adverb is citer's, beside its adjective's forms and citrum's
@@ -91,3 +89,48 @@ pinguis	pinguis	pingu+is	adjective 3rd nominative feminine singular is_e
 pinguis	pinguis	pingu+is	adjective 3rd nominative masculine singular is_e
 pinguis	pinguis	pingu+is	adjective 3rd vocative feminine singular is_e
 pinguis	pinguis	pingu+is	adjective 3rd vocative masculine singular is_e
+# The hundreds are plural only, so none of these is a feminine singular
+ducenta	ducenti	ducent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+ducenta	ducenti	ducent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+ducenta	ducenti	ducent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+trecenta	trecenti	trecent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+trecenta	trecenti	trecent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+trecenta	trecenti	trecent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+quadringenta	quadringenti	quadringent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+quadringenta	quadringenti	quadringent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+quadringenta	quadringenti	quadringent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+sescenta	sescenti	se_scent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+sescenta	sescenti	se_scent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+sescenta	sescenti	se_scent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+sescenta	sescenti	sescent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+sescenta	sescenti	sescent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+sescenta	sescenti	sescent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+septingenta	septingenti	septingent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+septingenta	septingenti	septingent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+septingenta	septingenti	septingent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+octingenta	octingenti	octingent+a	adjective 1st & 2nd accusative neuter plural us_a_um
+octingenta	octingenti	octingent+a	adjective 1st & 2nd nominative neuter plural us_a_um
+octingenta	octingenti	octingent+a	adjective 1st & 2nd vocative neuter plural us_a_um
+# The hundreds' old neuter singulars (mille quingentum aeris, Gellius 16.10.10), beside the genitive plural
+ducentum	ducenti	ducent+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+ducentum	ducenti	ducent+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+ducentum	ducenti	ducentum	adjective 1st & 2nd accusative neuter singular us_a_um indeclform
+ducentum	ducenti	ducentum	adjective 1st & 2nd nominative neuter singular us_a_um indeclform
+ducentum	ducenti	ducentum	adjective 1st & 2nd vocative neuter singular us_a_um indeclform
+trecentum	trecenti	trecent+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+trecentum	trecenti	trecent+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+trecentum	trecenti	trecentum	adjective 1st & 2nd accusative neuter singular us_a_um indeclform
+trecentum	trecenti	trecentum	adjective 1st & 2nd nominative neuter singular us_a_um indeclform
+trecentum	trecenti	trecentum	adjective 1st & 2nd vocative neuter singular us_a_um indeclform
+quingentum	quingenti	qui_ngent+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+quingentum	quingenti	qui_ngent+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+quingentum	quingenti	qui_ngentum	adjective 1st & 2nd accusative neuter singular us_a_um indeclform
+quingentum	quingenti	qui_ngentum	adjective 1st & 2nd nominative neuter singular us_a_um indeclform
+quingentum	quingenti	qui_ngentum	adjective 1st & 2nd vocative neuter singular us_a_um indeclform
+sescentum	sescenti	se_scent+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+sescentum	sescenti	se_scent+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+sescentum	sescenti	sescent+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+sescentum	sescenti	sescent+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+sescentum	sescenti	se_scentum	adjective 1st & 2nd accusative neuter singular us_a_um indeclform
+sescentum	sescenti	se_scentum	adjective 1st & 2nd nominative neuter singular us_a_um indeclform
+sescentum	sescenti	se_scentum	adjective 1st & 2nd vocative neuter singular us_a_um indeclform

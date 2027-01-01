@@ -290,25 +290,29 @@
 :wd:no_na_ginta_	numeral
 
 :le:ducenti
-:aj:ducent	us_a_um
+:aj:ducent	us_a_um pl
+:wd:ducentum	us_a_um neut nom voc acc sg
 
 :le:trecenti
-:aj:trecent	us_a_um
+:aj:trecent	us_a_um pl
+:wd:trecentum	us_a_um neut nom voc acc sg
 
 :le:quadringenti
-:aj:quadringent	us_a_um
+:aj:quadringent	us_a_um pl
 
 :le:quingenti
-:aj:qui_ngent	us_a_um
+:aj:qui_ngent	us_a_um pl
+:wd:qui_ngentum	us_a_um neut nom voc acc sg
 
 :le:sescenti
-:aj:se_scent	us_a_um
+:aj:se_scent	us_a_um pl
+:wd:se_scentum	us_a_um neut nom voc acc sg
 
 :le:septingenti
-:aj:septingent	us_a_um
+:aj:septingent	us_a_um pl
 
 :le:octingenti
-:aj:octingent	us_a_um
+:aj:octingent	us_a_um pl
 
 :le:nongenti
 :aj:no_ngent	us_a_um

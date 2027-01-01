@@ -2,15 +2,15 @@
 # tests/check_unchanged_output.py: exempt from its comparison in every run, each fails if its output did not change.
 # A commit that changes some output lists its own words here, in place of the ones before.
 
-# A nominative in the entry with its text in L&S, with its gender, and no more in the one that only sends there.
-alis
-
-# A form by diaeresis, and a syncopated one, each in its verb's entry in L&S.
-evoluam
-juerint
-
-# An adjective without a false adverb.
-pinguis
-
-# A lemma spelled as L&S's.
-undeviginti
+# Hundreds without a singular, but for four old neuters.
+ducenta
+ducentum
+octingenta
+quadringenta
+quingenti
+quingentum
+septingenta
+sescenta
+sescentum
+trecenta
+trecentum
