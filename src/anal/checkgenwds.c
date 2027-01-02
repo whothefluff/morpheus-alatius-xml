@@ -191,6 +191,81 @@ printf("liked [%s] hits [%d]\n", checks , hits);
 	return(hits);
 }
 
+#define PIECE_BOUNDARY '\001'
+
+static const char *next_letter(const char *s)
+{
+	while( *s && ! isalpha((unsigned char)*s) ) s++;
+	return(s);
+}
+
+static int starts_with_ns_nf_nx_or_nct(const char *s)
+{
+	const char * first = next_letter(s);
+	const char * second;
+
+	if( tolower((unsigned char)*first) != 'n' ) return(0);
+	second = next_letter(first+1);
+	switch( tolower((unsigned char)*second) ) {
+		case 's': case 'f': case 'x':
+			return(1);
+		case 'c':
+			return(tolower((unsigned char)*next_letter(second+1)) == 't');
+		default:
+			return(0);
+	}
+}
+
+/*
+ * The stems leave most of these vowels unmarked, because no verse shows their
+ * length: the syllable is long by position either way.
+ */
+static void lengthen_vowels_before_nasal_clusters(const char *s, char *lengthened, size_t size)
+{
+	size_t len = 0;
+
+	while( *s && len + 2 < size ) {
+		int is_vowel = strchr("aeiouyAEIOUY",*s) != NULL;
+		size_t nmarks;
+
+		lengthened[len++] = *s++;
+		nmarks = strspn(s,"_^");
+		if( is_vowel && ! memchr(s,HARDLONG,nmarks) && starts_with_ns_nf_nx_or_nct(s) ) {
+			lengthened[len++] = HARDLONG;
+			s += nmarks;
+		}
+	}
+	lengthened[len] = 0;
+}
+
+/*
+ * A vowel and its cluster can be in two pieces, such as the mon- and -s of
+ * mons, or the con- and stitu- of constituit.
+ */
+static void lengthen_analysis_before_nasal_clusters(gk_analysis *anal)
+{
+	char * pieces[] = { preverb_of(anal), aug1_of(anal), stem_of(anal), suffix_of(anal), endstring_of(anal) };
+	size_t npieces = sizeof pieces / sizeof pieces[0];
+	size_t i, len = 0;
+	char joined[LONGSTRING];
+	char lengthened[LONGSTRING];
+	char * piece = lengthened;
+
+	for(i=0;i<npieces;i++)
+		len += snprintf(joined+len,sizeof joined - len,"%s%c",pieces[i],PIECE_BOUNDARY);
+	lengthen_vowels_before_nasal_clusters(joined,lengthened,sizeof lengthened);
+	for(i=0;i<npieces;i++) {
+		char * end = strchr(piece,PIECE_BOUNDARY);
+
+		*end = 0;
+		Xstrncpy(pieces[i],piece,MAXWORDSIZE);
+		piece = end+1;
+	}
+
+	lengthen_vowels_before_nasal_clusters(workword_of(anal),lengthened,sizeof lengthened);
+	set_workword(anal,lengthened);
+}
+
 static int analerror  = 0;
 int AddAnalysis(gk_word *Gkword, gk_word *gkform)
 {
@@ -305,6 +380,7 @@ printf("lemam now [%s]\n", lemma_of(curanal) );
 
 	set_rawword(curanal,rawword_of(gkform));
 	set_workword(curanal,workword_of(gkform));
+	if( cur_lang() == LATIN ) lengthen_analysis_before_nasal_clusters(curanal);
 	
 	forminfo_of(curanal) = forminfo_of(gkform);
 
