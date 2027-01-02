@@ -4360,9 +4360,9 @@ Aene_as
 
 aene^a_tor		
 :le:aeneator
-:no:ae_ne^a_t	or_oLris masc
-:no:ae_ni^a_t	or_oLris masc orth
-:no:ae_na_t	or_oLris masc orth
+:no:aene^a_t	or_oLris masc
+:no:aeni^a_t	or_oLris masc orth
+:no:aena_t	or_oLris masc orth
 
 
 Aene_is		<itype>i^dis or i^dos</itype>	<gen>f.</gen>
@@ -65237,7 +65237,7 @@ e_le^va_tor
 E_li_a_s#2		<orth type=alt>Helias</orth>	<itype>ae</itype>
 Elia		
 :le:Elia
-:no:Eli	a_ae masc
+:no:E_li_	a_ae masc
 
 
 e_li^ces		
@@ -67922,6 +67922,7 @@ e^re_mus		<orth>e^re^mus</orth>
 e^re_mus		
 :le:eremus
 :no:e^re_m	us_i masc fem
+:no:e^re^m	us_i masc fem orth
 
 
 e_repti_ci^us		<orth>-tius</orth>	
@@ -112425,10 +112426,6 @@ li^bra_ri^o^lus
 li_bra_ri^us#1		
 :le:librarius#1
 :aj:li_bra_r	ius_ia_ium
-
-	<pos>Subst.</pos>
-li_bra_ri^us		
-:le:librarius
 :no:li_bra_r	ius_i masc
 
 
@@ -112440,10 +112437,6 @@ li_bra_ri^a
 li^bra_ri^us#2		
 :le:librarius#2
 :aj:li^bra_r	ius_ia_ium
-
-	<pos>Subst.</pos>
-li^-bra_ri^us		
-:le:librarius
 :no:li^-bra_r	ius_i masc
 
 
@@ -186359,16 +186352,13 @@ se^ru_
 se_rus		
 :le:serus
 :aj:se_r	us_a_um
+:no:se_r	us_i neut
 
 	<pos>adv.</pos>	<pos>adv.</pos>	<pos>adv.</pos>
 se_ra		
 :le:sera#2
 :no:se_r	a_ae fem
 
-
-se_rum		
-:le:serum
-:no:se_r	us_i neut
 
 	<pos>adv.</pos>
 se_ra^		<orth>se_rum</orth>	<orth>se_ro_^</orth>
@@ -209354,7 +209344,7 @@ Tro_i^lus
 
 Tro_ju^ge^na		
 :le:Trojugena
-:no:Troju^ge^n	a_ae masc fem
+:no:Tro_ju^ge^n	a_ae masc fem
 
 
 Tromenti_natri^bus	
@@ -209435,8 +209425,8 @@ tro^pus
 Tro_s#1		<itype>Tro_is</itype>	<gen>m.</gen>
 Tro_ja		<orth>Tro_ia</orth>	
 :le:Troja
-:no:Troj	a_ae fem
-#:no:Tro_i	a_ae fem orth
+:no:Tro_j	a_ae fem
+:no:Tro_i	a_ae fem orth
 
 
 
@@ -209448,17 +209438,17 @@ Tro_i^us
 Tro_ja_nus		
 :le:Troianus
 #:aj:Tro_ia_n	us_a_um
-:aj:Troja_n	us_a_um
+:aj:Tro_ja_n	us_a_um
 
 	<pos>Subst.</pos>
 Tro_ja_ni		
 :le:Trojani
-:no:Troja_n	us_i masc pl
+:no:Tro_ja_n	us_i masc pl
 
 
 Tro_-ja_num		
 :le:Trojanum
-:no:Troja_n	us_i neut
+:no:Tro_ja_n	us_i neut
 
 
 Tro_i^cus		

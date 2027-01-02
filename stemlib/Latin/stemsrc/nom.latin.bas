@@ -1059,6 +1059,10 @@
 
 :le:res
 :no:r		es_ei fem
+:wd:re_spu_bli^ca	es_ei fem nom voc sg
+:wd:re^i_pu_bli^cae	es_ei fem gen dat sg
+:wd:rempu_bli^cam	es_ei fem acc sg
+:wd:re_pu_bli^ca_	es_ei fem abl sg
 
 :le:robur
 :no:ro_b us_oris neut
