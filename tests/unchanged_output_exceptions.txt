@@ -2,33 +2,7 @@
 # its comparison in every run, each fails if its output did not change.
 # A commit that changes some output lists its own words here, in place of the ones before.
 
-# Lengths and lemmas by L&S.
-Clodia
-Clodiam
-Clodius
-Elias
-Helia
-Helias
-Troiam
-Troianus
-Troiugenas
-Trojanus
-aeneator
-balista
-connivit
-eremi
-exsilivi
-insilivi
-librariorum
-poterentur
-potitur
-reipublicae
-rempublicam
-republica
-resilivi
-respublica
-senices
-serum
-transilivi
-versavit
-vorsavit
+# A short o of intro- and retro- before a vowel.
+introeo
+introisset
+retroeunt

@@ -236,3 +236,6 @@ eremi	eremus	e^re_m+i_	noun 2nd nominative feminine plural us_i
 eremi	eremus	e^re_m+i_	noun 2nd nominative masculine plural us_i
 eremi	eremus	e^re_m+i_	noun 2nd vocative feminine plural us_i
 eremi	eremus	e^re_m+i_	noun 2nd vocative masculine plural us_i
+# The o of intro- and retro- is short before a vowel
+introisset	introeo	intro^:i_sset	verb subjunctive singular 3rd pluperfect active irreg_pp2
+retroeunt	retro_-eo#1	retro^:eunt	verb indicative plural 3rd present active irreg_pp1

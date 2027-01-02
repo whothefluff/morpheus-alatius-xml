@@ -6,6 +6,7 @@
 bool checkprevb(char *, char *, bool *);
 bool prvbcmp(char *, char *, bool *);
 void getrest(char *, char *, char *, char *);
+void shorten_intro_and_retro_before_vowel(char *, const char *);
 void rstprevb(char *, char *, gk_string *);
 int First_K_aspirate(char *);
 void shift_su_to_cu(char *);

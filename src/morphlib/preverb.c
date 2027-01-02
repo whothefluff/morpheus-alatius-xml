@@ -224,6 +224,15 @@ void getrest(char *workrest, char *word, char *workw, char *workp)
 /* nb this assumes no more than one accent in word; what if there's more? */
 }
 
+/*
+ * intro-, retro-: final o_ shortens to o^ before a vowel (vocalis ante vocalem)
+ */
+void shorten_intro_and_retro_before_vowel(char *prevb, const char *word)
+{
+	if( strcmp(prevb,"intro_") && strcmp(prevb,"retro_") ) return;
+	if( *word && strchr("aeiou",*word) ) prevb[strlen(prevb)-1] = '^';
+}
+
 void rstprevb(char *word, char *prevb, gk_string *gstr)
 /* word <- prevb+word */
 /* prevb should be fully accented (i.e.,from the array) */
@@ -301,12 +310,7 @@ void rstprevb(char *word, char *prevb, gk_string *gstr)
 			}
 		}
 
-/*
- * intro-, retro-: final o_ shortens to o^ before a vowel (vocalis ante vocalem)
- */
-		if( !strcmp(prevb,"intro_") || !strcmp(prevb,"retro_") ) {
-			if( strchr("aeiou",*word) ) *t = '^';
-		}
+		shorten_intro_and_retro_before_vowel(work,word);
 
 /*
  * dis- unchanged before "di" but loses 's' before 'd' otherwise
