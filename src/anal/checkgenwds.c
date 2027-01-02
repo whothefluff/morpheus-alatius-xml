@@ -16,6 +16,7 @@
 #include "../morphlib/gkstring.proto.h"
 #include "../morphlib/morphflags.proto.h"
 #include "../morphlib/morphstrcmp.proto.h"
+#include "../morphlib/preverb.proto.h"
 #include "../morphlib/setlang.proto.h"
 
 extern void zap2acc(char *);
@@ -380,7 +381,10 @@ printf("lemam now [%s]\n", lemma_of(curanal) );
 
 	set_rawword(curanal,rawword_of(gkform));
 	set_workword(curanal,workword_of(gkform));
-	if( cur_lang() == LATIN ) lengthen_analysis_before_nasal_clusters(curanal);
+	if( cur_lang() == LATIN ) {
+		lengthen_analysis_before_nasal_clusters(curanal);
+		shorten_intro_and_retro_before_vowel(preverb_of(curanal),stem_of(curanal));
+	}
 	
 	forminfo_of(curanal) = forminfo_of(gkform);
 
