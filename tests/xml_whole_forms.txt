@@ -75,7 +75,7 @@ perdidistin	perdo	perdi^disti_n	verb indicative singular 2nd perfect active perf
 promisistin	promitto	pro_mi_sisti_n	verb indicative singular 2nd perfect active perfstem
 promistin	promitto	pro_mi_sti_n	verb indicative singular 2nd perfect active perfstem contr
 scivin	scio	sci_vi_n	verb indicative singular 1st perfect active ivperf
-sensistin	sentio	sensisti_n	verb indicative singular 2nd perfect active perfstem
+sensistin	sentio	se_nsisti_n	verb indicative singular 2nd perfect active perfstem
 surrupuistin	surripio	surrupuisti_n	verb indicative singular 2nd perfect active perfstem early
 dixtin	dico#2	di_xti_n	verb indicative singular 2nd perfect active perfstem contr
 adduxtin	adduco	addu_xti_n	verb indicative singular 2nd perfect active perfstem contr
@@ -144,7 +144,7 @@ brevin	brevis	bre^vi_^n	adjective 3rd dative masculine singular is_e indeclform
 dignun	dignus	dignun	adjective 1st & 2nd nominative masculine singular us_a_um indeclform
 facilen	facilis	fa^ci^len	adverb adverb indeclform
 ingenuan	ingenuus	inge^nu^an	adjective 1st & 2nd nominative feminine singular us_a_um indeclform
-insanin	insanus#1	insa_ni_n	adjective 1st & 2nd nominative masculine plural us_a_um indeclform
+insanin	insanus#1	i_nsa_ni_n	adjective 1st & 2nd nominative masculine plural us_a_um indeclform
 lignean	ligneus	ligne^a_n	adjective 1st & 2nd ablative feminine singular us_a_um indeclform
 nullan	nullus	nu_llan	adjective 1st & 2nd nominative feminine singular us_a_um indeclform
 nullon	nullus	nu_llo_n	adjective 1st & 2nd ablative neuter singular us_a_um indeclform

@@ -568,7 +568,7 @@ test_readings_file() {
 test_readings_file W 2 xml_whole_forms.txt
 
 # ---------------------------------------------------------------------------
-# 7. Readings that a fix in the stem files or the ending tables sets (F1 onwards)
+# 7. Readings that a fix in the stem files, the ending tables or the analysis sets (F1 onwards)
 # ---------------------------------------------------------------------------
 hr "Readings set by stem fixes"
 

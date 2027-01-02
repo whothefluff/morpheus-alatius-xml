@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Checks that every test word's output is byte for byte the same as on the build before a change, and fails on any
-difference, except for the words in tests/unchanged_output_exceptions.txt, which a change of the stem files is meant to
-change. A word listed there whose output did not change fails too.
+difference, except for the words in tests/unchanged_output_exceptions.txt, which the change is meant to change. A word
+listed there whose output did not change fails too.
 
     python3 tests/check_unchanged_output.py --update   on the build before the change: writes the baseline
     python3 tests/check_unchanged_output.py            on the build with the change: compares with the baseline

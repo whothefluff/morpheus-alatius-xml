@@ -1,6 +1,7 @@
-# Words whose readings a fix in the stem files or the ending tables sets (F1 onwards in run_xml_tests.sh). One line per
-# reading Morpheus answers with, and it answers with no other: the word, the lemma, the stem with the ending after a +,
-# and the grammar. A word's F number is its place among the words here, so a new word goes at the end.
+# Words whose readings a fix in the stem files, the ending tables or the analysis sets (F1 onwards in
+# run_xml_tests.sh). One line per reading Morpheus answers with, and it answers with no other: the word, the lemma, the
+# stem with the ending after a +, and the grammar. A word's F number is its place among the words here, so a new word
+# goes at the end.
 #
 # facilis's neuter, and its adverb, which ls.nom lacked
 facile	facilis	fa^ci^l+e	adjective 3rd accusative neuter singular is_e
@@ -134,3 +135,14 @@ sescentum	sescenti	sescent+um	adjective 1st & 2nd genitive neuter plural us_a_um
 sescentum	sescenti	se_scentum	adjective 1st & 2nd accusative neuter singular us_a_um indeclform
 sescentum	sescenti	se_scentum	adjective 1st & 2nd nominative neuter singular us_a_um indeclform
 sescentum	sescenti	se_scentum	adjective 1st & 2nd vocative neuter singular us_a_um indeclform
+# A vowel is long before ns, nf, nx and nct: between the stem and the ending, between the preverb and the stem, and
+# inside the stem
+mons	mons	mo_n+s	noun 3rd nominative masculine singular s_tis
+constituit	constituo	co_nsti^tu^+it	verb indicative singular 3rd perfect active perfstem
+constituit	constituo	co_nsti^tu^+it	verb indicative singular 3rd present active conj3
+confero	confero	co_n:fe^ro_	verb indicative singular 1st present active irreg_pp1
+junxit	jungo	ju_nx+it	verb indicative singular 3rd perfect active perfstem
+sanctus	sancio	sa_nct+us	verb participle nominative masculine participle singular perfect passive pp4
+# And short before nc without a t
+vincit	vincio	vinc+it	verb indicative singular 3rd present active conj4
+vincit	vinco	vinc+it	verb indicative singular 3rd present active conj3
