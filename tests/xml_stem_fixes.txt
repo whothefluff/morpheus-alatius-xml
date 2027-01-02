@@ -146,3 +146,93 @@ sanctus	sancio	sa_nct+us	verb participle nominative masculine participle singula
 # And short before nc without a t
 vincit	vincio	vinc+it	verb indicative singular 3rd present active conj4
 vincit	vinco	vinc+it	verb indicative singular 3rd present active conj3
+# Names and nouns with L&S's lengths
+Clodius	Clodius	Clo_d+ius	adjective 1st & 2nd nominative masculine singular ius_ia_ium
+Clodius	Clodius	Clo_d+ius	noun 2nd nominative masculine singular ius_i
+Elias	Elias#1	E_li^+a^s	noun 3rd nominative feminine singular as_adis
+Elias	Elias#2	E_li_+a_s	noun 1st accusative masculine plural a_ae
+Elias	Elias#2	E_li_+a_s	noun 1st accusative masculine plural as_ae
+Elias	Elias#2	E_li_+a_s	noun 1st nominative masculine singular as_ae
+balista	balista#1	ba_list+a	noun 1st nominative feminine singular a_ae
+balista	balista#1	ba_list+a	noun 1st vocative feminine singular a_ae
+balista	balista#1	ba_list+a_	noun 1st ablative feminine singular a_ae
+aeneator	aeneator	aene^a_t+or	noun 3rd nominative masculine singular or_oLris
+aeneator	aeneator	aene^a_t+or	noun 3rd vocative masculine singular or_oLris
+# L&S's other spelling of Troja, beside Troius's form
+Troiam	Troius	Tro_+iam	adjective 1st & 2nd accusative feminine singular ius_ia_ium
+Troiam	Troja	Tro_i+am	noun 1st accusative feminine singular a_ae
+Troiam	Troja	Tro_j+am	noun 1st accusative feminine singular a_ae
+# res publica as one word, with the lengths of its two words
+respublica	res	re_spu_bli^ca	noun 5th nominative feminine singular es_ei indeclform
+respublica	res	re_spu_bli^ca	noun 5th vocative feminine singular es_ei indeclform
+rempublicam	res	rempu_bli^cam	noun 5th accusative feminine singular es_ei indeclform
+reipublicae	res	re^i_pu_bli^cae	noun 5th dative feminine singular es_ei indeclform
+reipublicae	res	re^i_pu_bli^cae	noun 5th genitive feminine singular es_ei indeclform
+republica	res	re_pu_bli^ca_	noun 5th ablative feminine singular es_ei indeclform
+# coniveo's spelling with nn, and no compound of nivit
+connivit	coniveo	conn+i_vit	verb indicative singular 3rd perfect active ivperf
+# The perfects of verso, and of salio in a compound, with a long vowel before the v
+versavit	verso	vers+a_vit	verb indicative singular 3rd perfect active avperf
+vorsavit	verso	vors+a_vit	verb indicative singular 3rd perfect active avperf
+exsilivi	exsilio	ex:si^l+i_vi_	verb indicative singular 1st perfect active ivperf comp_only raw_preverb
+# senex's plural in Plautus (Cistellaria 373), beside senes
+senices	senex	se^ni^ce_s	noun 3rd accusative masculine plural irreg_nom3 indeclform
+senices	senex	se^ni^ce_s	noun 3rd nominative masculine plural irreg_nom3 indeclform
+senices	senex	se^ni^ce_s	noun 3rd vocative masculine plural irreg_nom3 indeclform
+# The late hour is serus's, and the whey a word of its own
+serum	serum	se^r+um	noun 2nd accusative neuter singular us_i
+serum	serum	se^r+um	noun 2nd genitive neuter plural us_i poetic
+serum	serum	se^r+um	noun 2nd nominative neuter singular us_i
+serum	serum	se^r+um	noun 2nd vocative neuter singular us_i
+serum	serus	se_r+um	adjective 1st & 2nd accusative masculine singular us_a_um
+serum	serus	se_r+um	adjective 1st & 2nd accusative neuter singular us_a_um
+serum	serus	se_r+um	adjective 1st & 2nd genitive masculine plural us_a_um poetic
+serum	serus	se_r+um	adjective 1st & 2nd genitive neuter plural us_a_um poetic
+serum	serus	se_r+um	adjective 1st & 2nd nominative neuter singular us_a_um
+serum	serus	se_r+um	adjective 1st & 2nd nominative neuter singular us_a_um
+serum	serus	se_r+um	adjective 1st & 2nd vocative neuter singular us_a_um
+serum	serus	se_r+um	noun 2nd accusative neuter singular us_i
+serum	serus	se_r+um	noun 2nd genitive neuter plural us_i poetic
+serum	serus	se_r+um	noun 2nd nominative neuter singular us_i
+serum	serus	se_r+um	noun 2nd vocative neuter singular us_i
+# The copyist is the second librarius, and the weight the first
+librariorum	librarium	li^bra_r+io_rum	noun 2nd genitive neuter plural ius_i
+librariorum	librarius#1	li_bra_r+io_rum	adjective 1st & 2nd genitive masculine plural ius_ia_ium
+librariorum	librarius#1	li_bra_r+io_rum	adjective 1st & 2nd genitive neuter plural ius_ia_ium
+librariorum	librarius#1	li_bra_r+io_rum	noun 2nd genitive masculine plural ius_i
+librariorum	librarius#2	li^bra_r+io_rum	adjective 1st & 2nd genitive masculine plural ius_ia_ium
+librariorum	librarius#2	li^bra_r+io_rum	adjective 1st & 2nd genitive neuter plural ius_ia_ium
+librariorum	librarius#2	li^bra_r+io_rum	noun 2nd genitive masculine plural ius_i
+# A woman
+Clodiam	Clodia	Clo_di^+am	noun 1st accusative feminine singular a_ae
+Clodiam	Clodius	Clo_d+iam	adjective 1st & 2nd accusative feminine singular ius_ia_ium
+# Troja's own words have its length
+Trojanus	Trojanus	Tro_ja_n+us	adjective 1st & 2nd nominative masculine singular us_a_um
+Troiugenas	Trojugena	Tro_ju^ge^n+a_s	noun 1st accusative feminine plural a_ae
+Troiugenas	Trojugena	Tro_ju^ge^n+a_s	noun 1st accusative masculine plural a_ae
+# The poets' present and imperfect of potior are of the third conjugation
+potitur	potio#2	po^t+i_tur	verb indicative singular 3rd present passive conj4
+potitur	potior	po^t+i_tur	verb indicative singular 3rd present passive conj4
+potitur	potior	po^titur	verb indicative singular 3rd present passive conj3 early
+poterentur	potior	po^terentur	verb subjunctive plural 3rd imperfect passive conj3 early
+# A desert, with a short second vowel in Prudentius
+eremi	eremus	e^re^m+i_	adjective 1st & 2nd genitive masculine singular us_a_um
+eremi	eremus	e^re^m+i_	adjective 1st & 2nd genitive neuter singular us_a_um
+eremi	eremus	e^re^m+i_	adjective 1st & 2nd nominative masculine plural us_a_um
+eremi	eremus	e^re^m+i_	adjective 1st & 2nd vocative masculine plural us_a_um
+eremi	eremus	e^re^m+i_	noun 2nd genitive feminine singular us_i
+eremi	eremus	e^re^m+i_	noun 2nd genitive masculine singular us_i
+eremi	eremus	e^re^m+i_	noun 2nd nominative feminine plural us_i
+eremi	eremus	e^re^m+i_	noun 2nd nominative masculine plural us_i
+eremi	eremus	e^re^m+i_	noun 2nd vocative feminine plural us_i
+eremi	eremus	e^re^m+i_	noun 2nd vocative masculine plural us_i
+eremi	eremus	e^re_m+i_	adjective 1st & 2nd genitive masculine singular us_a_um
+eremi	eremus	e^re_m+i_	adjective 1st & 2nd genitive neuter singular us_a_um
+eremi	eremus	e^re_m+i_	adjective 1st & 2nd nominative masculine plural us_a_um
+eremi	eremus	e^re_m+i_	adjective 1st & 2nd vocative masculine plural us_a_um
+eremi	eremus	e^re_m+i_	noun 2nd genitive feminine singular us_i
+eremi	eremus	e^re_m+i_	noun 2nd genitive masculine singular us_i
+eremi	eremus	e^re_m+i_	noun 2nd nominative feminine plural us_i
+eremi	eremus	e^re_m+i_	noun 2nd nominative masculine plural us_i
+eremi	eremus	e^re_m+i_	noun 2nd vocative feminine plural us_i
+eremi	eremus	e^re_m+i_	noun 2nd vocative masculine plural us_i

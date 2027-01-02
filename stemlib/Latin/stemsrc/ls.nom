@@ -4341,9 +4341,9 @@ Aene_as
 
 aene^a_tor		
 :le:aeneator
-:no:ae_ne^a_t	or_oLris masc
-:no:ae_ni^a_t	or_oLris masc orth
-:no:ae_na_t	or_oLris masc orth
+:no:aene^a_t	or_oLris masc
+:no:aeni^a_t	or_oLris masc orth
+:no:aena_t	or_oLris masc orth
 
 
 Aene_is		<itype>i^dis or i^dos</itype>	<gen>f.</gen>
@@ -21405,7 +21405,7 @@ ballista#1		<orth>balista</orth>	<orth>ballistra</orth>
 
 balista#1
 :le:balista#1
-:no:balist	a_ae fem
+:no:ba_list	a_ae fem
 
 
 ballista_ri^um		<orth type=alt>balist-</orth>	
@@ -39259,12 +39259,12 @@ claudi^tas
 
 
 :le:Clodia
-:no:Clodi^	a_ae masc
+:no:Clo_di^	a_ae fem
 
 
 :le:Clodius
-:no:Clod	ius_i masc
-:aj:Clod	ius_ia_ium
+:no:Clo_d	ius_i masc
+:aj:Clo_d	ius_ia_ium
 
 
 Claudi^a_nus		
@@ -65075,9 +65075,9 @@ e_le^va_tor
 
 
 :le:Elias#2
-:no:E_li^ as_ae masc
-:no:He_li^ as_ae masc orth
-:no:E_li	a_ae masc orth
+:no:E_li_ as_ae masc
+:no:He_li_ as_ae masc orth
+:no:E_li_	a_ae masc orth
 
 
 e_li^ces		
@@ -67765,6 +67765,7 @@ e^re_mus		<orth>e^re^mus</orth>
 e^re_mus		
 :le:eremus
 :no:e^re_m	us_i masc fem
+:no:e^re^m	us_i masc fem orth
 
 
 e_repti_ci^us		<orth>-tius</orth>	
@@ -112117,10 +112118,6 @@ li^bra_ri^o^lus
 li_bra_ri^us#1		
 :le:librarius#1
 :aj:li_bra_r	ius_ia_ium
-
-	<pos>Subst.</pos>
-li_bra_ri^us		
-:le:librarius
 :no:li_bra_r	ius_i masc
 
 
@@ -112132,10 +112129,6 @@ li_bra_ri^a
 li^bra_ri^us#2		
 :le:librarius#2
 :aj:li^bra_r	ius_ia_ium
-
-	<pos>Subst.</pos>
-li^-bra_ri^us		
-:le:librarius
 :no:li^-bra_r	ius_i masc
 
 
@@ -185683,16 +185676,14 @@ se^ru_
 se_rus		
 :le:serus
 :aj:se_r	us_a_um
+:sl:serum
+:no:se_r	us_i neut
 
 	<pos>adv.</pos>	<pos>adv.</pos>	<pos>adv.</pos>
 se_ra		
 :le:sera#2
 :no:se_r	a_ae fem
 
-
-se_rum		
-:le:serum
-:no:se_r	us_i neut
 
 	<pos>adv.</pos>
 se_ra^		<orth>se_rum</orth>	<orth>se_ro_^</orth>
@@ -208639,7 +208630,7 @@ Tro_i^lus
 
 Tro_ju^ge^na		
 :le:Trojugena
-:no:Troju^ge^n	a_ae masc fem
+:no:Tro_ju^ge^n	a_ae masc fem
 
 
 Tromenti_natri^bus	
@@ -208720,8 +208711,8 @@ tro^pus
 Tro_s#1		<itype>Tro_is</itype>	<gen>m.</gen>
 Tro_ja		<orth>Tro_ia</orth>	
 :le:Troja
-:no:Troj	a_ae fem
-#:no:Tro_i	a_ae fem orth
+:no:Tro_j	a_ae fem
+:no:Tro_i	a_ae fem orth
 
 
 
@@ -208733,12 +208724,12 @@ Tro_i^us
 Tro_ja_nus		
 :le:Trojanus
 #:aj:Tro_ia_n	us_a_um
-:aj:Troja_n	us_a_um
+:aj:Tro_ja_n	us_a_um
 
 	<pos>Subst.</pos>
 Tro_ja_ni		
 :le:Trojani
-:no:Troja_n	us_i masc pl
+:no:Tro_ja_n	us_i masc pl
 
 
 Tro_i^cus		

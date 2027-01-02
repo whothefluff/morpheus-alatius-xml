@@ -3309,6 +3309,9 @@
 :vs:co_ni_v	conj2
 :vs:co_ni_v perfstem
 :vs:co_ni_x perfstem
+:vs:conni_v	conj2 orth
+:vs:conni_v perfstem orth
+:vs:conni_x perfstem orth
 :le:conjaceo
 :vs:con-ja^c	conj2
 :le:conjecto
@@ -10367,7 +10370,7 @@
 :le:nivesco
 :vs:ni^ve_sc	conj3
 :le:nivit
-:vs:ni^v	conj3
+:vs:ni^v	conj3 not_in_comp
 :le:nixor
 :de:nix	are_vb dep
 :le:nixurio
@@ -12430,10 +12433,10 @@
 :le:potior
 :vs:po^t	conj4 dep
 :vs:po^ti_t pp4
-:vb:po^titur	perfstem 3rd sg pres indic pass early
-:vb:po^tere_tur	perfstem 3rd sg imperf subj pass early
-:vb:po^tere_mur	perfstem 1st pl imperf subj pass early
-:vb:po^terentur	perfstem 3rd pl imperf subj pass early
+:vb:po^titur	conj3 3rd sg pres indic pass early
+:vb:po^tere_tur	conj3 3rd sg imperf subj pass early
+:vb:po^tere_mur	conj3 1st pl imperf subj pass early
+:vb:po^terentur	conj3 3rd pl imperf subj pass early
 :le:potito
 :de:po_ti^t	are_vb
 :le:praeaccipio
@@ -15028,7 +15031,7 @@
 :vs:si^l	conj4 comp_only
 :vs:sa^lu^    perfstem not_in_comp
 :vs:si^lu^    perfstem comp_only
-:vs:si^li^v    perfstem comp_only
+:vs:si^li_v    perfstem comp_only
 :vs:si^li^    perfstem comp_only
 :vs:sa^lt^    pp4 not_in_comp
 :vs:sult    pp4 comp_only
@@ -17395,8 +17398,8 @@
 :le:verso
 :vs:vers	conj1 not_in_comp
 :vs:vors	conj1 not_in_comp
-:vs:versav	perfstem not_in_comp
-:vs:vorsav	perfstem not_in_comp
+:vs:versa_v	perfstem not_in_comp
+:vs:vorsa_v	perfstem not_in_comp
 :vs:versa_t	pp4 not_in_comp
 :vs:vorsa_t	pp4 not_in_comp
 :le:versor
